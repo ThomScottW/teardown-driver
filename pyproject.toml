@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "teardown-driver"
+version = "0.1.0"
+description = "Run Teardown in an isolated background Windows desktop with live MJPEG spectating and zero-focus input injection."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.0"]
+
+[project.scripts]
+teardown-driver = "teardown_driver:main"
+
+[tool.setuptools]
+py-modules = ["teardown_driver"]

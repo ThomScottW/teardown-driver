@@ -1,0 +1,13 @@
+<scene version="4" shadowVolume="200 100 200">
+	<environment template="sunny" skyboxrot="-35" fogParams="400 2000 1 20"/>
+	<spawnpoint name="player" pos="0 2 18" rot="0 0 0"/>
+	<body name="ground" dynamic="false">
+		<voxbox pos="-60 -2 -60" size="1200 20 1200" material="masonry" color="0.34 0.35 0.37" texture="6 0.22"/>
+	</body>
+	<body name="target_wall" dynamic="true">
+		<voxbox pos="-6 0 -10" size="120 40 10" material="brick" color="0.65 0.28 0.22"/>
+	</body>
+	<body name="crates" dynamic="true">
+		<voxbox pos="3 0 -4" size="16 16 16" material="wood" color="0.62 0.45 0.26"/>
+	</body>
+</scene>

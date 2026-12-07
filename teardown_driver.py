@@ -864,7 +864,7 @@ class DriverHandler(BaseHTTPRequestHandler):
 def main() -> int:
     ap = argparse.ArgumentParser(description="Run Teardown in an isolated background desktop with MJPEG stream & input API.")
     ap.add_argument("--teardown-dir", type=Path, default=None, help="Teardown install dir (auto-discovered via Steam if omitted)")
-    ap.add_argument("--map", default="", help="Map XML/.bin path (defaults to stock data/bin/lee_sandbox.bin)")
+    ap.add_argument("--map", default="", help="Map XML path (defaults to bundled arena.xml)")
     ap.add_argument("--mod-id", default="", help="Mod ID (auto-derived from local mod folder if omitted)")
     ap.add_argument("--layers", default="", help="Optional scene layers")
     ap.add_argument("--script", default="data/script/sandbox.lua", help="Gamemode script path")
